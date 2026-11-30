@@ -110,5 +110,8 @@
 // VideoBrain support
 #include "support/videobrain/videobrain.h"
 
+// generic Ethernet bridge, any core
+#include "support/net/generic_net.h"
+
 // cores without consolidated support code
 #include "support/core/core_ids.h"

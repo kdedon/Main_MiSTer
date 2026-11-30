@@ -117,6 +117,10 @@ typedef struct {
 	uint32_t keyboard_as_joystick[256];
 	uint8_t sanity_check;
 	uint8_t remember_last_core;
+	char net_ip[32];
+	char net_gw[16];
+	char net_server[16];
+	char net_bootfile[40];
 } cfg_t;
 
 extern cfg_t cfg;

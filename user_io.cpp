@@ -1307,6 +1307,7 @@ void user_io_init(const char *path, const char *xml)
 	sgi_enet_stop();
 	decalpha_enet_stop();
 	xl1200_enet_stop();
+	generic_net_stop();
 
 	// we need to set the directory to where the XML file (MRA) is
 	// not the RBF. The RBF will be in arcade, which the user shouldn't
@@ -3188,6 +3189,7 @@ void user_io_poll()
 
 	user_io_send_buttons(0);
 	if (core_poll) core_poll();
+	generic_net_poll();
 
 	if (core_type == CORE_TYPE_8BIT && !is_menu())
 	{
