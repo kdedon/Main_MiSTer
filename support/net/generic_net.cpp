@@ -186,6 +186,7 @@ static int link_open(uint64_t c)
 
 	printf("generic_net: %s up, %02x:%02x:%02x:%02x:%02x:%02x, %u slots\n",
 	       name, m[0], m[1], m[2], m[3], m[4], m[5], 1u << ((c >> 8) & 7));
+	fflush(stdout);
 	return 1;
 }
 
@@ -195,6 +196,7 @@ static void link_down(void)
 	link_close();
 	up = 0;
 	printf("generic_net: down\n");
+	fflush(stdout);
 }
 
 void generic_net_stop(void)
